@@ -22,7 +22,7 @@
 
 ---
 
-## ✨ Features
+## Features
 
 | Module | Capabilities |
 | :--- | :--- |
@@ -77,7 +77,7 @@
 
 ---
 
-## 📦 Installation
+## Installation
 
 1. Download the latest `kitfields-*.zip` archive from the **[Releases](../../releases)** page.
 2. In your WordPress admin panel, go to **Plugins → Add New → Upload Plugin**.
@@ -89,7 +89,7 @@
 
 ---
 
-## 🚀 Usage Examples
+## Usage Examples
 
 ### 1. Theme Templates (PHP)
 
@@ -194,7 +194,7 @@ wp kitfields import kitfields-backup.json --replace
 
 ---
 
-## 🎨 Elementor Integration
+## Elementor Integration
 
 - **KitFields Repeater Widget (Free Elementor):** Choose a repeater and data source (current post, options page, or specific post ID), switch between grid and list layouts, and customize per-subfield visibility, before/after text, fallback, HTML tag, number formatting, image sizes/links, typography, shadows, borders, and spacing. Supports 16 direct subfield types and reads live rows on every page render.
 - **Dynamic Tags (Elementor Pro):** Registers under the **KitFields** group with tags for **Text / Number / Date / Choice**, **URL / Link / File**, **Image**, and **Gallery**. Supports `group.subfield` paths and automatically detects whether the source is a post, global option, taxonomy term, or user profile.
@@ -225,7 +225,7 @@ wp kitfields import kitfields-backup.json --replace
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 <details>
 <summary><b>Is KitFields free? Is there a Pro version?</b></summary>
@@ -247,7 +247,7 @@ The Elementor widget renders 16 direct subfield types. For nested groups or repe
 
 ---
 
-## 📄 License
+## License
 
 Distributed under the **[GNU General Public License v3.0](LICENSE)**.
 
