@@ -1,0 +1,139 @@
+/**
+ * KitFields — frontend styles for shortcodes and template output.
+ * Lightweight defaults; themes can override any rule.
+ */
+
+.kit-image {
+	display: inline-block;
+	max-width: 100%;
+	height: auto;
+}
+
+/* Gallery: [kit_field format="gallery"] and repeater galleries */
+.kit-gallery {
+	display: grid;
+	grid-template-columns: repeat(var(--kit-cols, 3), minmax(0, 1fr));
+	gap: 12px;
+	width: 100%;
+	max-width: 100%;
+}
+
+.kit-gallery__item {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.kit-gallery__item img,
+.kit-gallery img.kit-image {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: auto;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+}
+
+.kit-gallery--cols-1 { --kit-cols: 1; }
+.kit-gallery--cols-2 { --kit-cols: 2; }
+.kit-gallery--cols-3 { --kit-cols: 3; }
+.kit-gallery--cols-4 { --kit-cols: 4; }
+.kit-gallery--cols-5 { --kit-cols: 5; }
+.kit-gallery--cols-6 { --kit-cols: 6; }
+.kit-gallery--cols-7 { --kit-cols: 7; }
+.kit-gallery--cols-8 { --kit-cols: 8; }
+
+/* Repeater: [kit_repeater] */
+.kit-repeater-items {
+	display: grid;
+	grid-template-columns: repeat(var(--kit-cols, 1), minmax(0, 1fr));
+	gap: 24px;
+	width: 100%;
+}
+
+.kit-repeater-item {
+	min-width: 0;
+}
+
+.kit-subfield {
+	margin: 0 0 12px;
+}
+
+.kit-subfield:last-child {
+	margin-bottom: 0;
+}
+
+.kit-subfield__label {
+	display: block;
+	margin: 0 0 4px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: 0.03em;
+	text-transform: uppercase;
+	color: #646970;
+}
+
+.kit-subfield__value {
+	min-width: 0;
+	line-height: 1.6;
+	overflow-wrap: anywhere;
+}
+
+.kit-subfield__value > :first-child {
+	margin-top: 0;
+}
+
+.kit-subfield__value > :last-child {
+	margin-bottom: 0;
+}
+
+.kit-subfield__value img {
+	max-width: 100%;
+	height: auto;
+}
+
+.kit-subfield__value .kit-gallery {
+	margin-top: 2px;
+}
+
+.kit-subfield--image .kit-subfield__value img {
+	display: block;
+}
+
+/* Choice lists, color swatches and file links */
+.kit-choice-list {
+	margin: 0;
+	padding-left: 1.2em;
+	list-style: disc;
+}
+
+.kit-color-value {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-family: Consolas, Monaco, monospace;
+}
+
+.kit-color-swatch {
+	display: inline-block;
+	width: 16px;
+	height: 16px;
+	border: 1px solid rgba(0, 0, 0, 0.2);
+	border-radius: 3px;
+	vertical-align: middle;
+}
+
+.kit-file-link {
+	display: inline-block;
+}
+
+@media (max-width: 640px) {
+	.kit-shortcode-repeater.kit-repeater-items {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.kit-gallery {
+		grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+	}
+}

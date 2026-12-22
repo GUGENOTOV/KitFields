@@ -1,0 +1,124 @@
+/**
+ * KitFields — Elementor "KitFields Repeater" widget styles.
+ *
+ * Defaults use low specificity so Elementor's generated per-widget rules
+ * (`.elementor-element-xxxx .kit-repeater--layout-grid .kit-repeater-items`)
+ * always win, regardless of stylesheet order.
+ */
+
+.kit-repeater {
+	width: 100%;
+}
+
+.kit-repeater .kit-repeater-items {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 24px;
+	width: 100%;
+	align-items: stretch;
+}
+
+.kit-repeater--layout-list .kit-repeater-items {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.kit-repeater-item {
+	position: relative;
+	box-sizing: border-box;
+	min-width: 0;
+	width: 100%;
+}
+
+.kit-repeater-item > .kit-subfield:last-child {
+	margin-bottom: 0;
+}
+
+.kit-repeater .kit-subfield {
+	margin: 0 0 12px;
+}
+
+.kit-repeater .kit-subfield__value {
+	min-width: 0;
+	line-height: 1.6;
+	overflow-wrap: anywhere;
+}
+
+.kit-repeater .kit-subfield--textarea .kit-subfield__value p:first-child {
+	margin-top: 0;
+}
+
+.kit-repeater .kit-subfield--textarea .kit-subfield__value p:last-child {
+	margin-bottom: 0;
+}
+
+/* Image subfield */
+.kit-repeater .kit-subfield__image {
+	display: inline-block;
+	max-width: 100%;
+	height: auto;
+	vertical-align: middle;
+}
+
+.kit-repeater .kit-subfield__image-link {
+	display: inline-block;
+	max-width: 100%;
+	line-height: 0;
+}
+
+.kit-repeater .kit-subfield--image,
+.kit-repeater .kit-subfield--gallery {
+	line-height: 0;
+}
+
+.kit-repeater .kit-subfield--image > .kit-subfield__image-link,
+.kit-repeater .kit-subfield--image > .kit-subfield__image {
+	line-height: 0;
+}
+
+/* Gallery subfield */
+.kit-repeater .kit-gallery {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 12px;
+	width: 100%;
+	line-height: 0;
+}
+
+.kit-repeater .kit-gallery__item {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.kit-repeater .kit-gallery__item > a {
+	display: block;
+	line-height: 0;
+}
+
+.kit-repeater .kit-gallery__item img {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: auto;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+}
+
+/* Editor-only placeholder shown when there is nothing to render yet */
+.kit-repeater-editor-notice {
+	padding: 12px 14px;
+	background: #f0f6fc;
+	border: 1px dashed #2271b1;
+	border-radius: 4px;
+	color: #1d2327;
+	font-size: 13px;
+	line-height: 1.5;
+	text-align: left;
+}
+
+/* Narrow containers: let the grid collapse gracefully before Elementor breakpoints */
+@media (max-width: 767px) {
+	.kit-repeater .kit-repeater-items {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
