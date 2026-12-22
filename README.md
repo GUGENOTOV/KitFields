@@ -1,6 +1,6 @@
 <div align="center">
 
-    # KitFields
+# KitFields
 
 **Flexible Custom Fields, CPT, Taxonomy & Options Page Builder for WordPress**
 
