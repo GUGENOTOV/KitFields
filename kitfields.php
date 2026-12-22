@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: KitFields — Custom Fields, Post Types & Elementor Repeater
- * Plugin URI: https://example.com/kitfields
+ * Plugin URI: https://github.com/GUGENOTOV/KitFields
  * Description: Flexible custom fields builder: 20 field types, conditional logic, repeaters and groups, custom post types, taxonomies, global settings pages, template functions, shortcodes, REST API, WP-CLI, dynamic tags, and a repeater widget for Elementor. Free version — all features unlocked.
  * Version: 1.0.2_eng
  * Author: GUGEN
