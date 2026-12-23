@@ -201,7 +201,7 @@ wp kitfields import kitfields-backup.json --replace
 
 ---
 
-## 🗄 Architecture & Data Storage
+## Architecture & Data Storage
 
 - **Posts / Terms / Users:** `wp_postmeta`, `wp_termmeta`, `wp_usermeta` (meta key matches the field name).
 - **Global Options:** `wp_options` under `kitfields_opt_{page_slug}_{field_name}`.
@@ -210,7 +210,7 @@ wp kitfields import kitfields-backup.json --replace
 
 ---
 
-## 🔌 Developer Hooks
+## Developer Hooks
 
 | Hook | Description |
 | :--- | :--- |
